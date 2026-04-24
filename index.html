@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChuksFrank Properties Limited | Building Legacies on Solid Ground</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script>
+      // Instantly mark JS as active to prevent flash of unstyled/hidden content
+      document.documentElement.classList.add('js-active');
+    </script>
+  </head>
+  <body class="bg-neutral-light text-neutral-dark overflow-x-hidden">
+    
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md z-50 shadow-md border-b border-primary/5 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 py-3 md:py-4 flex flex-col md:flex-row justify-between items-center bg-white md:bg-transparent">
+        <div class="flex items-center space-x-2">
+          <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center shadow-lg">
+            <span class="text-secondary font-bold text-xl">CF</span>
+          </div>
+          <span class="text-xl md:text-2xl font-bold text-primary tracking-tighter">ChuksFrank <span class="text-secondary">Properties</span></span>
+        </div>
+        <div class="hidden md:flex items-center space-x-8 text-xs font-bold text-primary uppercase tracking-widest">
+          <a href="index.html" class="hover:text-secondary transition-colors underline-offset-8 decoration-2 hover:underline">Home</a>
+          <a href="projects.html" class="hover:text-secondary transition-colors underline-offset-8 decoration-2 hover:underline">Projects</a>
+          <a href="land.html" class="hover:text-secondary transition-colors underline-offset-8 decoration-2 hover:underline">Land</a>
+          <a href="about.html" class="hover:text-secondary transition-colors underline-offset-8 decoration-2 hover:underline">About</a>
+          <a href="gallery.html" class="hover:text-secondary transition-colors underline-offset-8 decoration-2 hover:underline">Gallery</a>
+          <a href="contact.html" class="hover:text-secondary transition-colors underline-offset-8 decoration-2 hover:underline">Contact</a>
+        </div>
+        <!-- Mobile Links -->
+        <div class="md:hidden mt-3 flex space-x-4 text-[9px] font-bold uppercase tracking-widest border-t border-primary/5 pt-3 w-full justify-center">
+          <a href="index.html" class="text-primary/70 hover:text-secondary">Home</a>
+          <a href="projects.html" class="text-primary/70 hover:text-secondary">Projects</a>
+          <a href="land.html" class="text-primary/70 hover:text-secondary">Land</a>
+          <a href="about.html" class="text-primary/70 hover:text-secondary">About</a>
+          <a href="contact.html" class="text-primary/70 hover:text-secondary">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section 1: Hero -->
+    <section id="home" class="relative min-h-[90vh] md:min-h-screen flex items-center pt-40 md:pt-24 pb-12 overflow-hidden bg-[#F8F9FA]">
+      <!-- Background Gradient Decor -->
+      <div class="absolute top-0 right-0 w-1/2 h-full bg-primary/[0.02] -skew-x-12 translate-x-20 pointer-events-none"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+        <!-- Hero Text -->
+        <div class="space-y-8 animate-fade-in opacity-0 order-2 lg:order-1">
+          <div class="inline-flex items-center space-x-3 px-4 py-2 bg-secondary/10 text-secondary border border-secondary/20 rounded-full text-[10px] font-black uppercase tracking-[0.2em]">
+            <span class="w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+            <span>Verified Land & Legal Assurance</span>
+          </div>
+          <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold text-primary leading-[1.1]">
+            Build Your Future <br/>on <span class="text-secondary italic">Solid Ground.</span>
+          </h1>
+          <p class="text-lg md:text-xl text-neutral-dark/70 leading-relaxed max-w-xl">
+            ChuksFrank Properties develops serviced land and quality homes in prime locations. Every acquisition is backed by a verified survey plan and C of O.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 pt-4">
+            <a href="#contact" class="bg-primary hover:bg-primary/90 text-white font-bold px-10 py-5 rounded-full text-center transition-all transform hover:scale-102 shadow-2xl flex items-center justify-center space-x-3 group">
+              <i class="fa-solid fa-calendar-check text-secondary group-hover:scale-125 transition-transform"></i>
+              <span>Schedule Site Visit</span>
+            </a>
+            <a href="#projects" class="border-2 border-primary/20 text-primary hover:border-primary font-bold px-10 py-5 rounded-full text-center transition-all flex items-center justify-center">
+              Our Portfolio
+            </a>
+          </div>
+        </div>
+        <!-- Hero Image -->
+        <div class="relative order-1 lg:order-2 h-72 md:h-[500px] lg:h-[600px] animate-fade-in opacity-0 animation-delay-200">
+          <div class="absolute -inset-4 bg-secondary/10 rounded-[2rem] transform -rotate-2 translate-x-2 -z-10"></div>
+          <img 
+            src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=60&w=800" 
+            alt="Modern luxury duplex development" 
+            class="w-full h-full object-cover rounded-[2.5rem] shadow-[0_50px_100px_-20px_rgba(15,76,58,0.3)] border-4 border-white"
+          />
+          <!-- Floating Badge -->
+          <div class="absolute -bottom-8 -right-8 bg-white p-8 rounded-3xl shadow-2xl border border-primary/5 hidden md:block animate-bounce-slow">
+            <div class="flex items-center space-x-5">
+              <div class="w-16 h-16 bg-secondary/20 rounded-2xl flex items-center justify-center text-primary">
+                <i class="fa-solid fa-award text-3xl text-secondary"></i>
+              </div>
+              <div class="pr-4">
+                <p class="text-3xl font-black text-primary">100%</p>
+                <p class="text-[10px] text-neutral-dark/40 font-bold uppercase tracking-widest">Legal Security</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Why Choose Us? -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 space-y-4">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary uppercase tracking-tight">The ChuksFrank Advantage</h2>
+          <div class="w-24 h-1 bg-secondary mx-auto"></div>
+          <p class="max-w-2xl mx-auto text-neutral-dark/70">We build confidence through transparency and excellence in infrastructure.</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div class="group p-8 rounded-2xl bg-neutral-light hover:bg-primary transition-all duration-500 shadow-sm hover:shadow-2xl">
+            <div class="w-14 h-14 bg-primary group-hover:bg-secondary rounded-xl flex items-center justify-center text-secondary group-hover:text-primary transition-colors mb-6">
+              <i class="fa-solid fa-gavel text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-primary group-hover:text-white transition-colors mb-4">Verified Legal Title</h3>
+            <p class="text-neutral-dark/70 group-hover:text-white/80 transition-colors leading-relaxed">
+              Every plot we sell comes with a survey plan and we assist with the Governor's Consent. No family land disputes.
+            </p>
+          </div>
+          <!-- Card 2 -->
+          <div class="group p-8 rounded-2xl bg-neutral-light hover:bg-primary transition-all duration-500 shadow-sm hover:shadow-2xl">
+            <div class="w-14 h-14 bg-primary group-hover:bg-secondary rounded-xl flex items-center justify-center text-secondary group-hover:text-primary transition-colors mb-6">
+              <i class="fa-solid fa-road text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-primary group-hover:text-white transition-colors mb-4">Serviced Infrastructure</h3>
+            <p class="text-neutral-dark/70 group-hover:text-white/80 transition-colors leading-relaxed">
+              We don't just sell bush land. We install paved roads, drainage systems, and boreholes before turnover.
+            </p>
+          </div>
+          <!-- Card 3 -->
+          <div class="group p-8 rounded-2xl bg-neutral-light hover:bg-primary transition-all duration-500 shadow-sm hover:shadow-2xl">
+            <div class="w-14 h-14 bg-primary group-hover:bg-secondary rounded-xl flex items-center justify-center text-secondary group-hover:text-primary transition-colors mb-6">
+              <i class="fa-solid fa-handshake text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold text-primary group-hover:text-white transition-colors mb-4">Flexible Payment Plans</h3>
+            <p class="text-neutral-dark/70 group-hover:text-white/80 transition-colors leading-relaxed">
+              Affordable entry with 'Pay and Build' plans. Spread payments over 12 to 18 months.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Signature Estates -->
+    <section id="projects" class="py-24 bg-neutral-body/50">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12 gap-8">
+          <div class="space-y-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary leading-tight">Where We Build</h2>
+            <p class="text-neutral-dark/70 max-w-lg">Explore our portfolio of premium estates across Nigeria's most strategic locations.</p>
+          </div>
+          <a href="#gallery" class="text-primary font-bold hover:text-secondary transition-colors flex items-center space-x-2 group shrink-0">
+            <span>View All Construction Updates</span>
+            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Project Card 1 -->
+          <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800" alt="ChuksFrank Garden City, Lekki" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute top-4 right-4 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow-lg">Sold Out</div>
+            </div>
+            <div class="p-8">
+              <div class="flex items-center space-x-2 text-secondary text-xs font-bold uppercase tracking-wider mb-2">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Lekki, Lagos State</span>
+              </div>
+              <h3 class="text-2xl font-bold text-primary mb-2">ChuksFrank Garden City</h3>
+              <p class="text-sm text-neutral-dark/60 italic">Luxury eco-friendly living with automated security systems.</p>
+            </div>
+          </div>
+          <!-- Project Card 2 -->
+          <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6199f7d009?auto=format&fit=crop&q=80&w=800" alt="The Grace Villas, Abuja" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute top-4 right-4 bg-secondary text-primary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow-lg">80% Occupied</div>
+            </div>
+            <div class="p-8">
+              <div class="flex items-center space-x-2 text-secondary text-xs font-bold uppercase tracking-wider mb-2">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Maitama, Abuja FCT</span>
+              </div>
+              <h3 class="text-2xl font-bold text-primary mb-2">The Grace Villas</h3>
+              <p class="text-sm text-neutral-dark/60 italic">Architectural masterpiece in the heart of the national capital.</p>
+            </div>
+          </div>
+          <!-- Project Card 3 -->
+          <div class="group bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-500">
+            <div class="relative h-64 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1599809275671-b5942cabc7a2?auto=format&fit=crop&q=80&w=800" alt="Landmark Fields, Port Harcourt" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+              <div class="absolute top-4 right-4 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest shadow-lg">Infrastructure</div>
+            </div>
+            <div class="p-8">
+              <div class="flex items-center space-x-2 text-secondary text-xs font-bold uppercase tracking-wider mb-2">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Port Harcourt, Rivers State</span>
+              </div>
+              <h3 class="text-2xl font-bold text-primary mb-2">Landmark Fields</h3>
+              <p class="text-sm text-neutral-dark/60 italic">Integrated smart city development with a central business hub.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Land for Sale -->
+    <section id="land" class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4 uppercase tracking-tight">Available Land Banking Opportunities</h2>
+        <div class="w-24 h-1 bg-secondary mx-auto mb-8"></div>
+        <p class="max-w-2xl mx-auto text-neutral-dark/70">Invest in pre-developed land plots and secure high returns in Nigeria's expanding real estate market.</p>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Plot A -->
+        <div class="border border-neutral-body bg-neutral-light/30 rounded-2xl p-6 hover:border-secondary transition-all hover:shadow-xl">
+          <div class="bg-primary/10 rounded-lg p-2 mb-4 text-center">
+            <span class="text-primary font-bold text-lg">₦5,000,000</span>
+          </div>
+          <h4 class="text-xl font-bold text-primary mb-3">Prime Residential Plot</h4>
+          <p class="text-sm font-semibold text-secondary mb-4 uppercase tracking-widest">500sqm Area</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Verified Dry Land
+            </li>
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Certificate of Occupancy (C of O)
+            </li>
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Near Expressway Access
+            </li>
+          </ul>
+          <a href="#contact" class="block w-full py-3 bg-primary text-white text-center font-bold rounded-lg hover:bg-secondary hover:text-primary transition-all">Request More Info</a>
+        </div>
+        <!-- Plot B -->
+        <div class="border-2 border-secondary bg-secondary/5 rounded-2xl p-6 relative transform lg:scale-105 shadow-2xl">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-secondary text-primary font-bold px-4 py-1 rounded-full text-xs uppercase tracking-widest shadow-lg">Hot Seller</div>
+          <div class="bg-secondary rounded-lg p-2 mb-4 text-center">
+            <span class="text-primary font-bold text-lg">₦8,500,000</span>
+          </div>
+          <h4 class="text-xl font-bold text-primary mb-3">Corner Piece Investment</h4>
+          <p class="text-sm font-semibold text-secondary mb-4 uppercase tracking-widest">650sqm Area</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              High Visibility Corner Plot
+            </li>
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Instant Allocation
+            </li>
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Premium Gated Location
+            </li>
+          </ul>
+          <a href="#contact" class="block w-full py-3 bg-secondary text-primary text-center font-bold rounded-lg hover:bg-primary hover:text-white transition-all shadow-lg">Request More Info</a>
+        </div>
+        <!-- Plot C -->
+        <div class="border border-neutral-body bg-neutral-light/30 rounded-2xl p-6 hover:border-secondary transition-all hover:shadow-xl">
+          <div class="bg-primary/10 rounded-lg p-2 mb-4 text-center">
+            <span class="text-primary font-bold text-lg">₦4,500,000</span>
+          </div>
+          <h4 class="text-xl font-bold text-primary mb-3">Duplex Residential Land</h4>
+          <p class="text-sm font-semibold text-secondary mb-4 uppercase tracking-widest">400sqm Area</p>
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Within Secured Estate
+            </li>
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              Ready-to-Build Approval
+            </li>
+            <li class="flex items-center text-sm text-neutral-dark/80">
+              <i class="fa-solid fa-check text-green-600 mr-2"></i>
+              24/7 Power Support
+            </li>
+          </ul>
+          <a href="#contact" class="block w-full py-3 bg-primary text-white text-center font-bold rounded-lg hover:bg-secondary hover:text-primary transition-all">Request More Info</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Testimonials -->
+    <section class="py-24 bg-neutral-body/10">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="text-center mb-16 space-y-4">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary uppercase tracking-tight">Voices of Trust</h2>
+          <div class="w-24 h-1 bg-secondary mx-auto"></div>
+          <p class="max-w-2xl mx-auto text-neutral-dark/70 italic">Real stories from our esteemed clients who built their futures with us.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <!-- Testimonial 1 -->
+          <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-2xl transition-all relative animate-fade-in">
+            <div class="absolute -top-6 left-8 w-12 h-12 bg-secondary rounded-2xl flex items-center justify-center text-primary shadow-lg">
+              <i class="fa-solid fa-quote-left text-xl"></i>
+            </div>
+            <p class="text-neutral-dark/70 leading-relaxed mb-8 pt-4">
+              "I was skeptical about buying land in Owerri while living in the UK, but ChuksFrank Properties made the process seamless. My C of O was delivered exactly as promised, and the constant video updates on my site development gave me total peace of mind."
+            </p>
+            <div class="flex items-center space-x-4">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&q=60&w=150" alt="Dr. Adaobi Nwosu" class="w-14 h-14 rounded-full object-cover border-2 border-secondary/30">
+              <div>
+                <p class="font-bold text-primary">Dr. Adaobi Nwosu</p>
+                <p class="text-[10px] text-secondary font-black uppercase tracking-widest">Medical Practitioner</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-2xl transition-all relative animate-fade-in animation-delay-200">
+            <div class="absolute -top-6 left-8 w-12 h-12 bg-secondary rounded-2xl flex items-center justify-center text-primary shadow-lg">
+              <i class="fa-solid fa-quote-left text-xl"></i>
+            </div>
+            <p class="text-neutral-dark/70 leading-relaxed mb-8 pt-4">
+              "The infrastructure at Landmark Fields is top-notch. I've bought land from other firms where 'developed' meant just clearing bushes. With ChuksFrank, the paved roads and functional drainage were ready before I even started my foundation."
+            </p>
+            <div class="flex items-center space-x-4">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=60&w=150" alt="Engr. Babatunde Lawal" class="w-14 h-14 rounded-full object-cover border-2 border-secondary/30">
+              <div>
+                <p class="font-bold text-primary">Engr. Babatunde Lawal</p>
+                <p class="text-[10px] text-secondary font-black uppercase tracking-widest">Structural Engineer</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-2xl transition-all relative animate-fade-in animation-delay-500">
+            <div class="absolute -top-6 left-8 w-12 h-12 bg-secondary rounded-2xl flex items-center justify-center text-primary shadow-lg">
+              <i class="fa-solid fa-quote-left text-xl"></i>
+            </div>
+            <p class="text-neutral-dark/70 leading-relaxed mb-8 pt-4">
+              "Highly professional team. What I appreciated most was their honesty regarding documentation. They didn't just sell me a plot; they walked me through the verification process at the state ministry. Truly an integrity-driven company."
+            </p>
+            <div class="flex items-center space-x-4">
+              <img src="https://images.unsplash.com/photo-1567532939604-b6c5b0ad2e01?auto=format&fit=crop&q=60&w=150" alt="Mrs. Chidera Eze" class="w-14 h-14 rounded-full object-cover border-2 border-secondary/30">
+              <div>
+                <p class="font-bold text-primary">Mrs. Chidera Eze</p>
+                <p class="text-[10px] text-secondary font-black uppercase tracking-widest">Entrepreneur</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Gallery / Documentation -->
+    <section id="gallery" class="py-24 bg-primary text-white">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="flex flex-col md:flex-row items-center justify-between mb-16 gap-8">
+          <div class="space-y-4 text-center md:text-left">
+            <h2 class="text-3xl md:text-4xl font-bold text-secondary uppercase tracking-tight">Proof of Delivery</h2>
+            <p class="max-w-xl opacity-80 leading-relaxed">We provide legal security and physical results. Transparent documentation and visible estate development are our promises to you.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Item 1 -->
+          <div class="group relative aspect-square rounded-2xl overflow-hidden shadow-2xl cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1589216532372-2c2f3844f23b?auto=format&fit=crop&q=80&w=600" alt="Legal Survey Plan Document and stamp" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" />
+            <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors"></div>
+            <div class="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/20 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+              <p class="text-xs font-bold uppercase tracking-widest text-secondary">Documentation</p>
+              <p class="text-sm font-semibold">Official Legal Survey Plan</p>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="group relative aspect-square rounded-2xl overflow-hidden shadow-2xl cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19480c5?auto=format&fit=crop&q=80&w=600" alt="Groundbreaking ceremony at construction site" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" />
+            <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors"></div>
+            <div class="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/20 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+              <p class="text-xs font-bold uppercase tracking-widest text-secondary">Milestone</p>
+              <p class="text-sm font-semibold">Estate Groundbreaking Ceremony</p>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="group relative aspect-square rounded-2xl overflow-hidden shadow-2xl cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=600" alt="Client signing official Deed of Assignment" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" />
+            <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors"></div>
+            <div class="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/20 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+              <p class="text-xs font-bold uppercase tracking-widest text-secondary">Success Story</p>
+              <p class="text-sm font-semibold">Client Signing & Closing</p>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="group relative aspect-square rounded-2xl overflow-hidden shadow-2xl cursor-pointer">
+            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=600" alt="Aerial drone shot of developed estate" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" />
+            <div class="absolute inset-0 bg-primary/40 group-hover:bg-transparent transition-colors"></div>
+            <div class="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/20 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all">
+              <p class="text-xs font-bold uppercase tracking-widest text-secondary">Development</p>
+              <p class="text-sm font-semibold">Infrastructure Drone Map Shot</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact & Inquiry -->
+    <section id="contact" class="py-24 bg-white relative overflow-hidden">
+      <!-- Decorative Element -->
+      <div class="absolute top-0 right-0 w-1/3 h-full bg-secondary/5 -skew-x-12 transform translate-x-1/2 pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+          <!-- Contact Info -->
+          <div class="space-y-12">
+            <div>
+              <h2 class="text-4xl font-bold text-primary mb-6">Let's Discuss Your Investment</h2>
+              <p class="text-neutral-dark/70 leading-relaxed text-lg mb-8">
+                Ready to secure your piece of the earth? Our experienced sales consultants are waiting to guide you through the process of land acquisition.
+              </p>
+              <div class="space-y-6">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0">
+                    <i class="fa-solid fa-location-dot text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold text-primary">Head Office Address</p>
+                    <p class="text-neutral-dark/70">Ishiuzo Egbu, Owerri Imo State.</p>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0">
+                    <i class="fa-solid fa-phone text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold text-primary">Phone Line</p>
+                    <p class="text-neutral-dark/70">+234 816 318 4936</p>
+                  </div>
+                </div>
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center text-primary shrink-0">
+                    <i class="fa-solid fa-envelope text-xl"></i>
+                  </div>
+                  <div>
+                    <p class="font-bold text-primary">Email Inquiries</p>
+                    <p class="text-neutral-dark/70 text-sm">chuksfrankproperties@gmail.com</p>
+                  </div>
+                </div>
+                <!-- WhatsApp Button -->
+                <div class="pt-6">
+                  <a href="https://wa.me/2348163184936?text=Hello%20ChuksFrank%20Properties,%20I%20am%20interested%20in%20your%20real%20estate%20opportunities." 
+                     target="_blank" 
+                     class="inline-flex items-center space-x-3 bg-[#25D366] hover:bg-[#128C7E] text-white px-8 py-4 rounded-full font-bold transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Chat with us on WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Business Hours Brief -->
+            <div class="bg-primary/5 p-6 rounded-2xl border border-primary/10">
+              <p class="text-primary font-bold mb-2">Visit Our Office</p>
+              <p class="text-xs text-neutral-dark/60 font-semibold uppercase tracking-widest leading-loose">
+                Mon - Fri: 8:00 AM - 6:00 PM<br/>
+                Sat: 9:00 AM - 4:00 PM (Site Visits Only)
+              </p>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="bg-white p-8 md:p-12 rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] border border-neutral-body relative z-10">
+            <form id="contactForm" class="space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label class="block text-sm font-bold text-primary mb-2 uppercase tracking-wide">Full Name</label>
+                  <input type="text" name="name" required class="w-full bg-neutral-light border border-neutral-body px-4 py-3 rounded-lg focus:outline-none focus:border-secondary transition-colors" placeholder="e.g., John Chuks" />
+                </div>
+                <div>
+                  <label class="block text-sm font-bold text-primary mb-2 uppercase tracking-wide">Phone Number</label>
+                  <input type="tel" name="phone" required class="w-full bg-neutral-light border border-neutral-body px-4 py-3 rounded-lg focus:outline-none focus:border-secondary transition-colors" placeholder="+234 800..." />
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-primary mb-2 uppercase tracking-wide">Email Address</label>
+                <input type="email" name="email" required class="w-full bg-neutral-light border border-neutral-body px-4 py-3 rounded-lg focus:outline-none focus:border-secondary transition-colors" placeholder="name@domain.com" />
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-primary mb-2 uppercase tracking-wide">Interested In:</label>
+                <select name="type" required class="w-full bg-neutral-light border border-neutral-body px-4 py-3 rounded-lg focus:outline-none focus:border-secondary transition-colors">
+                  <option value="Land Purchase">Land Purchase / Land Banking</option>
+                  <option value="Buying a House">Buying a Completed Home</option>
+                  <option value="Investment">Joint Venture / Investment Opportunity</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-primary mb-2 uppercase tracking-wide">Message</label>
+                <textarea name="message" rows="4" class="w-full bg-neutral-light border border-neutral-body px-4 py-3 rounded-lg focus:outline-none focus:border-secondary transition-colors" placeholder="How can we help you achieve your property goals?"></textarea>
+              </div>
+              <button type="submit" class="w-full py-4 bg-secondary text-primary font-bold text-lg rounded-xl shadow-lg hover:shadow-2xl hover:bg-secondary/90 transform hover:-translate-y-1 transition-all active:scale-95 uppercase tracking-widest">
+                Send Inquiry
+              </button>
+              <p class="text-center text-xs text-neutral-dark/50">Your details are safe with us according to our Privacy Policy.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary pt-16 pb-8 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 md:px-8">
+        <div class="flex flex-col lg:flex-row justify-between items-center gap-12 mb-16">
+          <div class="space-y-6 text-center lg:text-left">
+            <div class="flex items-center space-x-2 justify-center lg:justify-start">
+              <div class="w-8 h-8 bg-secondary rounded flex items-center justify-center">
+                <span class="text-primary font-bold text-sm">CF</span>
+              </div>
+              <span class="text-2xl font-bold text-white tracking-tight">ChuksFrank <span class="text-secondary">Properties</span></span>
+            </div>
+            <p class="text-white/60 max-w-sm mx-auto lg:mx-0">Building trust, delivering quality infrastructure, and securing your future through legendary real estate developments.</p>
+            <div class="flex items-center space-x-4 justify-center lg:justify-start">
+              <a href="https://wa.me/2348163184936?text=Hello%20ChuksFrank%20Properties,%20I'd%20like%20to%20inquire%20about%20your%20services." 
+                 target="_blank" 
+                 class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white hover:bg-[#25D366] hover:text-white hover:border-[#25D366] transition-all"
+                 title="WhatsApp">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+              </a>
+              <a href="#" class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white hover:bg-secondary hover:text-primary hover:border-secondary transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white hover:bg-secondary hover:text-primary hover:border-secondary transition-all"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="w-10 h-10 border border-white/20 rounded-full flex items-center justify-center text-white hover:bg-secondary hover:text-primary hover:border-secondary transition-all"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+          
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-8">
+            <div class="space-y-4">
+              <p class="text-secondary font-bold text-xs uppercase tracking-widest">Company</p>
+              <nav class="flex flex-col space-y-2 text-white/70 text-sm font-semibold">
+                <a href="#home" class="hover:text-white transition-colors">About Us</a>
+                <a href="#projects" class="hover:text-white transition-colors">Our Estates</a>
+                <a href="#land" class="hover:text-white transition-colors">Land Listings</a>
+              </nav>
+            </div>
+            <div class="space-y-4">
+              <p class="text-secondary font-bold text-xs uppercase tracking-widest">Legal</p>
+              <nav class="flex flex-col space-y-2 text-white/70 text-sm font-semibold">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Sale</a>
+                <a href="#" class="hover:text-white transition-colors">Verification Process</a>
+              </nav>
+            </div>
+            <div class="space-y-4 hidden sm:block">
+              <p class="text-secondary font-bold text-xs uppercase tracking-widest">Regions</p>
+              <nav class="flex flex-col space-y-2 text-white/70 text-sm font-semibold">
+                <a href="#" class="hover:text-white transition-colors">Lagos</a>
+                <a href="#" class="hover:text-white transition-colors">Abuja</a>
+                <a href="#" class="hover:text-white transition-colors">Port Harcourt</a>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-semibold text-white/40 uppercase tracking-widest text-center">
+          <p>© 2025 ChuksFrank Properties Limited. RC: 1234567. Building Legacies on Solid Ground.</p>
+          <p>Handcrafted by ChuksFrank Properties Digital Team</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+

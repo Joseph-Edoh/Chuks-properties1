@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+
+  --color-primary: #0F4C3A; /* Deep Emerald Green */
+  --color-secondary: #E8A317; /* Modern Gold/Amber */
+  --color-accent: #E8A317;
+  
+  --color-neutral-light: #F8F9FA;
+  --color-neutral-body: #E9ECEF;
+  --color-neutral-dark: #212529;
+
+  --animate-fade-in: fade-in 1.2s ease-out forwards;
+  --animate-grow-width: grow-width 1.5s ease-out forwards;
+
+  /* Animations */
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes grow-width {
+    from { width: 0; }
+    to { width: 6rem; }
+  }
+}
+
+/* Base and Utility layers */
+.js-active .animate-fade-in {
+  opacity: 0;
+}
+
+.animate-fade-in.is-visible {
+  animation: fade-in 1.2s ease-out forwards;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans text-neutral-dark bg-neutral-light antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer utilities {
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-500 { animation-delay: 500ms; }
+}
